@@ -1,6 +1,8 @@
+
+
 # Transmission InfluxDB Metrics Exporter
 
-This is program scrapes statistics from running [transmission](https://transmissionbt.com/) torrent daemon(s), and inserts them into InfluxDB.
+This is a program that scrapes statistics from running [transmission](https://transmissionbt.com/) torrent daemon(s), and inserts them into InfluxDB.
 
 This allows for querying of transmission time-series statistics for use with applications such as dashboards.
 
